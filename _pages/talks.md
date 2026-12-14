@@ -20,8 +20,8 @@ nav_order: 5
             <th>Audience</th>
         </tr>
         <tr>
-            <td>Dec 2026</td>
-            <td><a href="{{ '/talks/hs-robotics-2026.html' | relative_url }}" target="_self">Teaching Robots to Walk&hellip; and building robots that help people walk</a></td>
+            <td>Dec 14, 2026</td>
+            <td><a href="{{ '/talks/hs-robotics-2026.html' | relative_url }}" target="_self">‘Iolani School Visit</a></td>
             <td>High-school robotics class</td>
         </tr>
     </table>
