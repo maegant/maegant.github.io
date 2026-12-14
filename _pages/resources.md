@@ -23,7 +23,7 @@ horizontal: false
         </tr>
     </table>
 
-<h2 class="category">other resources</h2>
+<h2 class="category" style="margin-top: 3rem;">other resources</h2>
 
 <div class="justify-content-center">
     A growing collection of various non-research stuff.
