@@ -11,7 +11,7 @@ nav_order: 5
         <header class="post-header">
             <h2 class="post-title">Talks</h2>
         </header>
-        <p>Slides from some of my recent talks. Click a title to open the slides in your browser (use the arrow keys to move between slides).</p>
+        <p>Slides from some of my recent talks.</p>
     </div>
     <table style="width: 100%;">
         <tr>
