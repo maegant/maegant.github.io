@@ -1,12 +1,27 @@
 ---
 layout: page
-title: resources
-permalink: /resources/
+title: other
+permalink: /other/
 nav: true
-nav_order: 6
+nav_order: 5
 display_categories: [resources, fun]
 horizontal: false
 ---
+
+<h2 class="category">talks</h2>
+<p>Slides from some of my recent talks.</p>
+<table style="width: 100%;">
+        <tr>
+            <th>Date</th>
+            <th>Title</th>
+            <th>Audience</th>
+        </tr>
+        <tr>
+            <td>Dec 14, 2026</td>
+            <td><a href="{{ '/talks/hs-robotics-2026.html' | relative_url }}" target="_self">Teaching Robots to Walk<br>&hellip;and building robots that help people walk</a></td>
+            <td>‘Iolani School Class</td>
+        </tr>
+    </table>
 
 <div class="justify-content-center">
     A growing collection of various non-research stuff.
