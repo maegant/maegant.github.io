@@ -22,7 +22,7 @@ nav_order: 5
         <tr>
             <td>Dec 14, 2026</td>
             <td><a href="{{ '/talks/hs-robotics-2026.html' | relative_url }}" target="_self">‘Iolani School Visit</a></td>
-            <td>High-school robotics class</td>
+            <td>‘Iolani School Class</td>
         </tr>
     </table>
 </html>
